@@ -1,0 +1,18 @@
+# ─── Customer Segmentation Pipeline Configuration ────────────────────────────
+
+clustering:
+  n_clusters: 5          # Number of customer segments
+  random_state: 42       # Reproducibility seed
+  n_init: 10             # KMeans initializations
+  max_iter: 300          # KMeans max iterations
+
+features:
+  recency_offset_days: 1040   # Days to subtract for recency normalization
+
+dbscan:                  # Alternative model (experimental)
+  eps: 0.8
+  min_samples: 10
+
+tsne:
+  perplexity: 50
+  random_state: 42
